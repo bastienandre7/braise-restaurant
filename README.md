@@ -4,7 +4,7 @@ Braise is a modern restaurant website concept for a seasonal wood-fire restauran
 
 I designed and developed the website with a warm, Mediterranean-inspired visual style, focusing on the restaurant's identity, menu and overall customer experience.
 
-[**Live Demo →**](https://braise-restaurant.vercel.app/)
+[**Live Demo →**](https://braise-restaurant.netlify.app/)
 
 ## ✨ Features
 
